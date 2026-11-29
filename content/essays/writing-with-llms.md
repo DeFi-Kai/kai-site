@@ -2,8 +2,6 @@
 date = '2026-11-16T09:00:00-05:00'
 draft = false
 title = 'How to Write With AI Without Letting It Write for You'
-description = '''This guide covers how I use LLMs to make writing more productive while staying involved in the thinking throughout the process.'''
-description_italic = true
 
 [cover]
 image = 'images/writing-with-llms/cover.png'
