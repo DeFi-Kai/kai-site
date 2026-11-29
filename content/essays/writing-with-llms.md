@@ -14,7 +14,7 @@ Discussing writing with AI is becoming as [controversial](https://x.com/jranoyes
 
 I believe that AI works best for writing when you design its scope around the thinking required at each stage. It can support your process, but it should never replace your involvement or judgment.
   
-Here’s how you can think of it: each stage of the writing process exercises a different “mental muscle”. Drafting, for instance, helps us get our thoughts out, while editing helps us evaluate and refine our ideas. When you exercise these muscles, you become a better thinker (and writer), and your unique perspective is reflected in the output. This is what distinguishes you from another writer.
+Here’s how you can think of it: each stage of the writing process exercises a different “mental muscle”. Drafting, for instance, helps us get our thoughts out, while editing helps us evaluate and refine our ideas. When you exercise these muscles, you become a better writer (and thinker), and your unique perspective is reflected in the output. This is what distinguishes you from another writer and makes writing worth reading in the first place.
 
 The goal is to use AI in a way that promotes this sort of original thinking rather than replacing it. And since each stage of writing involves a different kind of judgment, AI’s role needs to adapt accordingly.
 
