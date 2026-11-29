@@ -14,11 +14,15 @@ hiddenInList = true
 
 ---
 
-When ChatGPT launched in 2022, my employers encouraged us to experiment with it, so I started using it to generate first drafts. With all the hype surrounding "AI workflows," I was hoping AI would 10x my productivity. But when I read through the drafts, the tone felt sterile and I didn’t agree with half the arguments. By the time I finished rewriting them, I realized I could’ve just written the whole thing myself.
+Discussing writing with AI is becoming as [controversial](https://x.com/jranoyes/status/2126394227353583854) as revealing your political party. Purists believe that AI should be nowhere near writing, while the techno-optimist crowd is trying to find ways to “deslopify” AI prose. I’m somewhere in the middle.
 
-If AI couldn’t draft for me, maybe it was a better editor? So I tried writing everything myself and using AI only for editing. This introduced another problem. When I asked it to edit an entire draft in one sweep, it would sometimes change arguments or phrasing that I wanted to keep. I wrote the drafts myself, only to have AI inject its arguments into my writing.
+I believe that AI works best for writing when you design its scope around the thinking required at each stage. It can support your process, but it should never replace your involvement or judgment.
+  
+Here’s how you can think of it: each stage of the writing process exercises a different “mental muscle”. Drafting, for instance, helps us get our thoughts out, while editing helps us evaluate and refine our ideas. When you exercise these muscles, you become a better thinker (and writer), and your unique perspective is reflected in the output. This is what distinguishes you from another writer.
 
-Neither of these approaches was efficient. And looking back, I made the same mistake in both attempts: I handed over an entire task to AI without considering the kind of judgment it required. The problem with that approach is that each stage of the writing process exercises a different "mental muscle." Drafting, for instance, helps us get our thoughts out, while editing helps us evaluate and refine our ideas. The goal is to use AI in a way that promotes this sort of original thinking rather than replacing it. And since each stage of writing involves a different kind of judgment, AI's role needs to adapt accordingly.
+The goal is to use AI in a way that promotes this sort of original thinking rather than replacing it. And since each stage of writing involves a different kind of judgment, AI’s role needs to adapt accordingly.
+
+You might be wondering why the description of the process is so abstract. It’s because there is no one-size-fits-all solution, and if you treat it like that, then it’ll only result in suboptimal outputs and outsourced thinking.
 
 I’ll walk through each stage of my writing process, sharing how I use AI along with my prompts and tools. **You can also find the complete collection of prompts on [GitHub.](https://github.com/DeFi-Kai/writing-with-llms-toolkit/tree/main)**
 ## Drafting & outlining  
