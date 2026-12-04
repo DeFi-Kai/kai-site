@@ -10,7 +10,7 @@ hiddenInSingle = true
 hiddenInList = true
 +++
 
-Admitting that you write with AI becoming as [controversial](https://x.com/jranoyes/status/2126394227353583854) as revealing your political party. Purists believe that AI should be nowhere near writing, while the techno-optimist crowd is trying to find ways to “deslopify” AI prose. I’m somewhere in the middle.
+Admitting that you write with AI is becoming as [controversial](https://x.com/jranoyes/status/2126394227353583854) as revealing your political party. Purists believe that AI should be nowhere near writing, while the techno-optimist crowd is trying to find ways to “deslopify” AI prose. I’m somewhere in the middle.
 
 From my research, I've found that AI works best for writing when you design its scope around the thinking required at each stage. It can support your process, but it should never replace your involvement or judgment.
   
