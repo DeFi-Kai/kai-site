@@ -7,7 +7,7 @@ aliases = ['/work/building-an-agentic-pipeline-for-onchain-analytics/', '/data/a
 tags = ['Data & Methods', 'Technical Writing']
 +++
 
-At [Blocmates](https://x.com/blocmates), we use Claude to help us write SQL queries and Python scripts for data analysis. This helps us finish research reports faster, but it also introduces another problem: managing context.
+At [Blocmates](https://x.com/blocmates), we use Claude to write SQL queries and Python scripts for data analysis. This helps us finish research reports faster, but it also introduces another problem: managing context.
 
 Each new analysis require us to provide Claude with table schemas, API documentation, and other project-specific information. We also have to copy and paste code between Claude, Dune, and other tools. These repetitive tasks take time and introduce opportunities for errors-- undermining the time saved by using an LLM in the first place.
 
