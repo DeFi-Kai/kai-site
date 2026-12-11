@@ -12,7 +12,7 @@ hiddenInList = true
 
 It's getting to the point where admitting that you write with AI is as [controversial](https://x.com/jranoyes/status/2126394227353583854) as revealing your political party. On one side, purists believe that AI should be nowhere near writing. And on the other, the techno-optimist crowd is trying to find ways to “deslopify” AI prose. I’m somewhere in the middle.
 
-I believe AI can improve the quality of my work and, in some cases, help me work faster. But I don't want to give up my personal voice or stop improving as a writer. It took me a few years to figure out how to balance these interests, but I’ve finally settled on a workflow.
+I believe AI can improve the quality of my work and, in some cases, help me work faster. But I don't want to give up my personal voice or stop improving as a writer. It took me a few years to figure this out—how to balance the two—but I’ve finally settled on a workflow.
 
 From my research, I've found that AI works best for writing when you design its scope around the thinking required at each stage. It can support your process, but it should never replace your involvement or judgment.
   
