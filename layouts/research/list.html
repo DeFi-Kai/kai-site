@@ -23,9 +23,11 @@
 {{- $groups := slice
   (dict "key" "market-structure" "title" "Market Structure & Risk")
   (dict "key" "trade-ideas" "title" "Investment Research / Trade Ideas")
+  (dict "key" "applied-research" "title" "Applied Research")
 }}
 
-{{- $all := .RegularPages }}
+{{/* Include applied research published as case studies without duplicating the articles. */}}
+{{- $all := union .RegularPages (where site.RegularPages "Params.research_group" "applied-research") }}
 {{- $grouped := slice }}
 
 {{- range $groups }}
