@@ -9,7 +9,7 @@ tags = ['Research & Analysis']
 
 {{< img src="images/defi-lending-endgame/defi-lending-profit-pool-cover.png" alt="DeFi lending profit pool" >}}
 
-[Citi Institute projects](https://www.citigroup.com/global/insights/tokenization-2030) that tokenized financial assets could reach $5.5 trillion by 2030 under its base-case scenario. As financial assets move onto blockchain-based infrastructure, the expansion of eligible collateral could create new opportunities for financial institutions in digital asset lending markets.
+Research from [Citi Institute](https://www.citigroup.com/global/insights/tokenization-2030) projects that tokenized financial assets could reach $5.5 trillion by 2030 under its base-case scenario. As financial assets move onto blockchain-based infrastructure, the expansion of eligible collateral could create new opportunities for financial institutions in digital asset lending markets.
 
 Understanding the economics of existing lending markets is an important starting point for assessing these opportunities. Institutions including [S&P Global](https://www.spglobal.com/en/research-insights/special-reports/defi-aave-lending-protocol-analysis), [Fidelity Digital Assets](https://www.fidelitydigitalassets.com/research-and-insights/coin-report-aave-aave) and the [Bank of Canada](https://www.bankofcanada.ca/2026/04/staff-analytical-paper-2026-13/) have published research examining the economics and mechanics of digital asset lending platforms.
 

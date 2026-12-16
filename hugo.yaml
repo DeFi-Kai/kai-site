@@ -41,7 +41,7 @@ params:
   homeInfoParams:
     Title: "Hi, I'm Kai."
     Content: |
-      I write about technology and build tools and workflows that solve practical problems. My path into technology started with writing. I began my career as an editorial assistant at Increment, Stripe’s quarterly magazine for software development teams. Since then, I’ve expanded beyond writing into technical research, data analysis, and software implementation.
+      My path into technology started with writing. I began my career as an editorial assistant at Increment, Stripe’s quarterly magazine for software development teams. Since then, I’ve expanded beyond writing into technical research, data analysis, and software implementation.
 
       [More about me →](./about/)
     FeaturedWork:
@@ -51,7 +51,7 @@ params:
       - title: "How to Write With AI Without Letting It Write for You"
         pageRef: /essays/writing-with-llms
         description: "Essay · AI & Writing"
-      - title: "Building an Agentic Pipeline for Data Analysis"
+      - title: "Building an AI-assisted Pipeline for Onchain Data Analysis"
         pageRef: /case-studies/automated-etl-pipeline-for-onchain-analysis
         description: "Case Study · AI, Automation, and Data Analysis"
       - title: "Building a Local AI System for Financial Markets & Digital Asset Intelligence"
