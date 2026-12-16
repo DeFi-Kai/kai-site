@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 650" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="stars" width="193" height="137" patternUnits="userSpaceOnUse">
+      <g fill="#a8c9bd">
+        <circle cx="17" cy="22" r=".7" opacity=".38"/><circle cx="81" cy="64" r=".8" opacity=".24"/>
+        <circle cx="149" cy="32" r=".65" opacity=".4"/><circle cx="181" cy="115" r=".9" opacity=".22"/>
+        <circle cx="51" cy="103" r=".65" opacity=".33"/><circle cx="117" cy="124" r=".7" opacity=".28"/>
+        <circle cx="129" cy="79" r=".5" opacity=".5"/><circle cx="38" cy="54" r=".5" opacity=".3"/>
+      </g>
+      <g fill="#d7a584"><circle cx="105" cy="12" r=".7" opacity=".33"/><circle cx="165" cy="88" r=".6" opacity=".35"/></g>
+    </pattern>
+    <path id="teal" d="M-80 382 C90 260 185 446 325 350 S487 286 586 372 S724 490 831 350 S1012 277 1126 343 S1304 440 1520 267"/>
+    <path id="rust" d="M-80 390 C112 483 187 270 332 367 S485 460 593 428 S753 320 852 389 S993 484 1106 366 S1302 289 1520 381"/>
+    <path id="gold" d="M-80 422 C74 337 196 405 316 374 S474 296 592 397 S755 472 878 415 S1045 388 1160 432 S1363 392 1520 341"/>
+    <linearGradient id="fade" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#0b101c"/><stop offset="1" stop-color="#111b25"/></linearGradient>
+    <filter id="glow" x="-15%" y="-55%" width="130%" height="210%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <path fill="url(#fade)" d="M0 0h1440v650H0z"/>
+  <path fill="url(#stars)" d="M0 0h1440v650H0z"/>
+  <g fill="none" stroke-linecap="round">
+    <g filter="url(#glow)" stroke-width="11" opacity=".4">
+      <use xlink:href="#teal" stroke="#3aafaa"/><use xlink:href="#gold" stroke="#dda778"/>
+      <use xlink:href="#rust" stroke="#ad5661"/>
+    </g>
+    <g stroke="#3baca7" stroke-width="1" opacity=".68">
+      <use xlink:href="#teal" transform="translate(0,-35)"/><use xlink:href="#teal" transform="translate(0,-28)"/>
+      <use xlink:href="#teal" transform="translate(0,-21)"/><use xlink:href="#teal" transform="translate(0,-14)"/>
+      <use xlink:href="#teal" transform="translate(0,-7)"/><use xlink:href="#teal"/>
+      <use xlink:href="#teal" transform="translate(0,7)"/><use xlink:href="#teal" transform="translate(0,14)"/>
+      <use xlink:href="#teal" transform="translate(0,21)"/><use xlink:href="#teal" transform="translate(0,28)"/>
+      <use xlink:href="#teal" transform="translate(0,35)"/>
+    </g>
+    <g stroke="#b85c5e" stroke-width="1" opacity=".57">
+      <use xlink:href="#rust" transform="translate(0,-30)"/><use xlink:href="#rust" transform="translate(0,-22)"/>
+      <use xlink:href="#rust" transform="translate(0,-14)"/><use xlink:href="#rust" transform="translate(0,-6)"/>
+      <use xlink:href="#rust" transform="translate(0,2)"/><use xlink:href="#rust" transform="translate(0,10)"/>
+      <use xlink:href="#rust" transform="translate(0,18)"/><use xlink:href="#rust" transform="translate(0,26)"/>
+      <use xlink:href="#rust" transform="translate(0,34)"/>
+    </g>
+    <g stroke="#d6a16e" stroke-width="1" opacity=".64">
+      <use xlink:href="#gold" transform="translate(0,-23)"/><use xlink:href="#gold" transform="translate(0,-15)"/>
+      <use xlink:href="#gold" transform="translate(0,-7)"/><use xlink:href="#gold" transform="translate(0,1)"/>
+      <use xlink:href="#gold" transform="translate(0,9)"/><use xlink:href="#gold" transform="translate(0,17)"/>
+      <use xlink:href="#gold" transform="translate(0,25)"/>
+    </g>
+    <g stroke="#57b0aa" stroke-width=".8" opacity=".34">
+      <path d="M115 132v298m182-182v222m221-306v254m244-190v250m235-325v328m218-263v252m190-335v310"/>
+    </g>
+    <g stroke="#c77b69" stroke-width=".8" opacity=".31">
+      <path d="M193 247v268m216-359v337m221-207v266m246-398v284m231-223v283m223-350v336"/>
+    </g>
+  </g>
+  <g fill="#d8a579" opacity=".7">
+    <circle cx="193" cy="247" r="2"/><circle cx="409" cy="156" r="2"/><circle cx="630" cy="286" r="1.6"/>
+    <circle cx="876" cy="154" r="1.7"/><circle cx="1107" cy="215" r="2"/><circle cx="1330" cy="148" r="2"/>
+  </g>
+  <g fill="#6abcb3" opacity=".65">
+    <circle cx="115" cy="132" r="1.7"/><circle cx="297" cy="248" r="2"/><circle cx="518" cy="164" r="2"/>
+    <circle cx="762" cy="228" r="2"/><circle cx="997" cy="153" r="1.8"/><circle cx="1215" cy="218" r="2"/>
+  </g>
+</svg>
