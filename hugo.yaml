@@ -44,6 +44,9 @@ params:
 
       [More about me →](./about/)
     FeaturedWork:
+      - title: "Finding Federal Funding Opportunities for WestEd"
+        pageRef: /case-studies/federal-funding-opportunities-for-wested
+        description: "Case Study · Research & Data Analysis"
       - title: "How to Write With AI Without Letting It Write for You"
         pageRef: /essays/writing-with-llms
         description: "Essay · AI & Writing"
