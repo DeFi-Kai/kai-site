@@ -15,8 +15,12 @@
             {{- if not $page }}
                 {{- errorf "Featured work page not found: %s" .pageRef }}
             {{- end }}
+            {{- $url := $page.RelPermalink }}
+            {{- with ($page.Param "externalUrl") }}
+                {{- $url = . }}
+            {{- end }}
             <li>
-                <a href="{{ $page.RelPermalink }}">{{ .title }}</a>
+                <a href="{{ $url }}">{{ .title }}</a>
                 <span class="featured-work-description">{{ .description }}</span>
             </li>
             {{- end }}

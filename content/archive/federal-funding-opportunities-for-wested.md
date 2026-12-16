@@ -1,10 +1,9 @@
 +++
 date = '2026-12-16T09:00:00-05:00'
-draft = false
+draft = true
 title = 'Finding Federal Funding Opportunities for WestEd'
 description = 'A source-led research project that screens federal notices and develops opportunity briefs using award data and organizational experience.'
 tags = ['Data & Methods', 'Research']
-research_listing = true
 +++
 
 How do you turn a long list of federal funding notices into a shortlist worth investigating? I built a research workflow using WestEd, a nonprofit education research and service agency, as a case study. It combines public notices, historical awards, and descriptions of WestEd's work to identify potential opportunities for closer review.
