@@ -43,7 +43,7 @@ This report covers all three. The thesis is that the middle position, owning som
 
 ## The case for Robinhood
 
-As a mobile-first app, Robinhood has become the most active trading venue for U.S. retail. As of May 2025, it serves 25.8 million funded accounts and manages $255 billion in platform assets across equities, options, crypto, and cash.
+As a mobile-first app, Robinhood has become the most active trading venue for U.S. retail. As of May 2025, it serves 25.8 million funded accounts and manages $255 billion in platform assets across equities, options, digital assets, and cash.
 
 {{< img src="images/superapp-stack/robinhood-vs-hyperliquid-5.png" alt="Robinhood accounts and assets chart" class="centered-image" >}}
 
@@ -55,7 +55,7 @@ Robinhood restructured the model by removing commissions entirely and monetizing
 
 In this model, Robinhood doesn't provide liquidity directly. It originates retail flow and sells it to wholesale market makers, who quote spreads and pocket the difference.
 
-Lately, they're moving to meet the demand for crypto among retail traders. In Q1 2025, the leading source of transaction-based revenue were crypto transactions, which produced $252 million in revenue. For context, Robinhood's options revenue was $240 million and equities revenue was $56 million for the same period.
+Lately, they're moving to meet the demand for digital assets among retail traders. In Q1 2025, digital asset transactions were the leading source of transaction-based revenue, producing $252 million. For context, Robinhood's options revenue was $240 million and equities revenue was $56 million for the same period.
 
 {{< img src="images/superapp-stack/robinhood-vs-hyperliquid-6.png" alt="Robinhood revenue mix chart" class="centered-image" >}}
 
@@ -68,7 +68,7 @@ This improves their already robust product suite, which now includes:
 - Strategies (automated hedge-fund strategies)
 - Options (equities)
 - Equities perps and spot
-- Crypto perps and spot
+- Digital asset perpetuals and spot trading
 - Prediction markets
 
 Robinhood may not appeal to the cyberpunk / decentralization maxi, but its distribution edge gives it a realistic shot at onboarding millions before they reach DeFi-native frontends like Phantom.
@@ -79,7 +79,7 @@ By owning both layers, distribution and infrastructure, Robinhood is positioning
 
 If Robinhood fails to create meaningful DeFi-integrated products that resonate with users, it risks being outpaced by protocols with stronger offerings or a better understanding of user behavior.
 
-In the age of Superapps, companies will either integrate crypto meaningfully, or be left behind.
+In the age of Superapps, companies will either integrate digital assets meaningfully, or be left behind.
 
 ## The case for Hyperliquid
 
@@ -159,7 +159,7 @@ Three strategic positions emerge from the analysis. Full-stack ownership (Robinh
 
 The middle is where companies get squeezed. Owning some of the stack but not all means competing with full-stack players on one side and pure-play specialists on the other.
 
-Historically, centralized exchanges have had a clear edge due to off-ramp access and regulatory compliance. As crypto embeds deeper into financial apps and consumer platforms, off-ramps abstract away. That weakens the CEX model's biggest moat and opens room for both full-stack incumbents like Robinhood and distribution-only aggregators like Phantom to capture displaced users.
+Historically, centralized exchanges have had a clear edge due to off-ramp access and regulatory compliance. As digital assets become more embedded in financial apps and consumer platforms, off-ramps abstract away. That weakens the CEX model's biggest moat and opens room for both full-stack incumbents like Robinhood and distribution-only aggregators like Phantom to capture displaced users.
 
 At present, Hyperliquid's HIP-3 framework gives it the broadest product scope among the three. Robinhood will need to move faster on onchain features like strategy vaults and synthetic assets to keep pace. Phantom benefits regardless of which infrastructure provider wins, as long as the aggregation model remains composable.
 
@@ -174,7 +174,7 @@ At present, Hyperliquid's HIP-3 framework gives it the broadest product scope am
 ### Where the investable wedges sit
 
 1. **Regulated frontends for HIP-3 markets.** HIP-3 lets anyone spin up a perp market. The wedge is jurisdiction-specific or asset-class-specific frontends with compliance built in.
-2. **Regional distribution specialists.** Phantom owns Western mobile-first crypto users. The regional analogs in LATAM, SEA, and MENA are still open.
+2. **Regional distribution specialists.** Phantom owns Western mobile-first digital asset users. The regional analogs in LATAM, SEA, and MENA are still open.
 3. **B2B onchain settlement infrastructure for incumbent brokerages.** Robinhood builds this internally. The opportunity for new entrants is providing it as a primitive to traditional brokerages and fintechs that want tokenization without owning the chain.
 4. **Routing and aggregation layers.** As more rails compete, the abstraction layer that picks the best route per trade becomes valuable on its own.
 

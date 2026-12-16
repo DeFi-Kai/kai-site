@@ -23,6 +23,7 @@ params:
   ShowCodeCopyButtons: true
   ShowBreadCrumbs: true
   mainSections:
+    - research
     - case-studies
     - technical-guides
     - essays
@@ -66,6 +67,9 @@ params:
 
 menu:
   main:
+    - name: Research
+      url: /research/
+      weight: 1
     - name: Case Studies
       url: /case-studies/
       weight: 2

@@ -8,7 +8,7 @@ tags = ['Investment Research']
 hiddenInHomeList = true
 +++
 
-*Companion investment thesis to [The DeFi Lending Endgame]({{< relref "/archive/defi-lending-endgame" >}}), which covers the economics of onchain lending facilities and the evolving competition.*
+*Companion investment thesis to [The Digital Asset Lending Landscape]({{< relref "/research/defi-lending-endgame" >}}), which covers the economics of onchain lending facilities and the evolving competition.*
 
 ---
 
@@ -59,7 +59,7 @@ The chart shows realized earnings growth (black) compared to loan book growth (b
 
 The black above blue indicates that earnings grew faster than loan book, displaying a high margin. In mid 2025, the lines crossed indicating the growth of margin flipping negative. The book is now growing faster than earnings which shows that margin is compressing (0.99%-0.60%).
 
-Realized growth is falling, but the three forces behind it are not the same. First, the loan book is shrinking because collateral and loans on Aave are crypto-native assets, so the book moves with the market and contracts in a downturn. That part is cyclical and recovers when the cycle turns. Secondly, $15B in TVL migrated away after the rsETH bridge exploit.
+Realized growth is falling, but the three forces behind it are not the same. First, the loan book is shrinking because collateral and loans on Aave are native digital assets, so the book moves with the market and contracts in a downturn. That part is cyclical and recovers when the cycle turns. Secondly, $15B in TVL migrated away after the rsETH bridge exploit.
 
 The third force, margin compression, is a different story. Base lending is commoditizing, so the spread Aave earns on each loan is structurally declining, and that does not come back on its own. This matters because the implied bar is a perpetual growth rate, a number the business has to hit through the entire cycle. A temporary cyclical dip does not threaten it, but a permanent decline in margin does because it's the sole piece that actually has to clear the bar. Presently, trailing earnings growth sits at +38.5%, however earnings have been flat at ~$122-$128M for seven months.
 

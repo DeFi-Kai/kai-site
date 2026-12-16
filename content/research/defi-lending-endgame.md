@@ -1,17 +1,30 @@
 +++
 date = '2026-07-14T09:00:00-04:00'
 draft = false
-title = 'The DeFi Lending Endgame'
+title = 'The Digital Asset Lending Landscape'
 slug = 'defi-lending-endgame'
-aliases = ['/writing/defi-lending-endgame/', '/research/defi-lending-endgame/']
+aliases = ['/archive/defi-lending-endgame/', '/writing/defi-lending-endgame/']
 tags = ['Research & Analysis']
+research_group = 'market-structure'
 +++
 
 {{< img src="images/defi-lending-endgame/defi-lending-profit-pool-cover.png" alt="DeFi lending profit pool" >}}
 
+The tokenization of financial assets raises important questions about the future of credit markets and financial intermediation. [Citi Institute projects](https://www.citigroup.com/global/insights/tokenization-2030) that tokenized financial assets could reach $5.5 trillion by 2030 under its base-case scenario. Research from the [DTCC](https://www.dtcc.com/press-releases/2026/tokenized-collateral-could-unlock-billions-in-capital-and-transform-liquidity-management) and [IMF](https://www.elibrary.imf.org/view/journals/068/2026/001/article-A001-en.xml) examines how tokenization could improve capital efficiency, collateral utilization and financial intermediation.
+
+**The objective of this report is to understand the structure, competitive dynamics and economics of existing digital asset lending markets.** The analysis was guided by three questions: How do lending platforms create economic value? What determines their ability to capture that value? And to what extent are their competitive advantages sustainable?
+
+The analysis is intended to help:
+- **Financial institutions** assess opportunities for market entry and participation in digital asset credit markets.
+- **Asset managers and investment firms** evaluate the economics, competitive advantages and long-term prospects of lending businesses.
+- **Digital asset infrastructure providers** assess their competitive positioning and inform decisions about pricing, distribution and business model design.
+
+---
+## Intro
+
 Lending is one of the oldest functions in finance. A lender lets a borrower turn $1 of collateral into more than $1 worth of financial exposure while charging interest for it. Homeowners do this with a home equity line of credit (HELOC), and options traders do this with margin. The modern economy relies on credit for various financial functions demonstrating a clear product-market fit.
 
-Crypto performs the same function through lending protocols. A user deposits an asset, borrows against it, and pays interest on the loan. Aave, the leading lending venue, accepts USDC, EUR, and gold-pegged assets as collateral and intermediates ~$10B in active loans. The base primitive supports cash-and-carry trades and long and short positions, and it has grown into curated vault products through protocols like Morpho which recently integrated with Coinbase. In structure these venues now resemble global FX markets.
+Digital asset lending protocols perform the same function. A user deposits an asset, borrows against it, and pays interest on the loan. Aave, the leading lending venue, accepts USDC, EUR, and gold-pegged assets as collateral and intermediates ~$10B in active loans. The base primitive supports cash-and-carry trades and long and short positions, and it has grown into curated vault products through protocols like Morpho which recently integrated with Coinbase. In structure these venues now resemble global FX markets.
 
 The industry is evolving and the competitive landscape is following suit. Specifically, the interest rate a borrower pays has converged into a narrow band across every major protocol, and the share of that interest each protocol keeps is converging with it. When both the price and the margin flatten this way, the only variable left to move is scale. The business becomes a contest for the largest loan book, and the question worth answering is which venue wins that contest, and whether its market price already reflects the answer.
 
@@ -24,7 +37,7 @@ The industry is evolving and the competitive landscape is following suit. Specif
 
 ## How we got here
 
-Total active loans peaked at $52.3B in September 2025 at the height of the bull market but loans have since dropped to $24.4B as of July 2026. Since the majority of collateral on lending platforms are crypto-native assets, market prices and platform inventory are self-referential.
+Total active loans peaked at $52.3B in September 2025 at the height of the bull market but loans have since dropped to $24.4B as of July 2026. Since the majority of collateral on lending platforms consists of native digital assets, market prices and platform inventory are self-referential.
 
 BTC and ETH (incl. LSTs and BTC wrappers) make up 76% of net total value locked (TVL) across Aave (77%), Morpho (67%), and SparkLend (87%).
 
@@ -51,7 +64,7 @@ In its current state, lending is a power law category. Aave holds 43% of DeFi ac
 
 *Source: DefiLlama*
 
-While the lending category is consolidating, the business of lending dollars against crypto collateral is becoming commoditized. With more competition, best practices diffuse across venues. And because the smart contracts are open source, rivals fork the winning design outright, making convergence mechanical.
+While the lending category is consolidating, the business of lending dollars against digital asset collateral is becoming commoditized. With more competition, best practices diffuse across venues. And because the smart contracts are open source, rivals fork the winning design outright, making convergence mechanical.
 
 Gross borrow yield is the interest (price) borrowers pay per dollar of active loans. It rose with rates into early 2025, then converged. By mid-2026 all eight venues sat in a tight 3.5% to 5.5% band.
 
@@ -105,7 +118,7 @@ Earnings expressed as a formula is: Earnings = Scale × Price × Capture
 
 {{< img src="images/defi-lending-endgame/formula-revenue.png" alt="Earnings formula: scale is the only lever left" >}}
 
-The market is essentially betting on whose loan book can compound over time and expand beyond the cyclicality of crypto. Scale is the active lever and distribution is the moat. And projects are approaching the scale issue with drastically different strategies.
+The market is essentially betting on whose loan book can compound over time and expand beyond digital asset market cycles. Scale is the active lever and distribution is the moat. And projects are approaching the scale issue with drastically different strategies.
 
 ## Where we are today: integrated vs. unbundled
 
@@ -212,7 +225,7 @@ On the other hand, Euler also has a thin take rate of ~6%, but with a P/S of 0.4
 
 ## Category-wide Catalysts
 
-DeFi lending presently has a finite ceiling and is mostly a beta-to-crypto product. The biggest unlock comes from private credit and RWA collateral. Moreover, pending regulations can lift demand for the entire sector.
+DeFi lending presently has a finite ceiling and remains highly exposed to digital asset prices. The biggest unlock comes from private credit and RWA collateral. Moreover, pending regulations can lift demand for the entire sector.
 
 ### RWAs & Private Credit
 
@@ -245,7 +258,7 @@ Scale is the only lever left, but liquidity is the scarce input that scale is bu
 
 Sky is the clearest example as it sets the savings rate it pays to hold USDS, and it also sets the base rate it charges to lend it. Since it controls both legs it can administer spread that stays relatively steady. So the durable position in the lending wars may not be a lender after all, and instead it may be the stablecoin franchise that supplies the liquidity.
 
-Aave understands this, and is using GHO to move from renting the dollar to issuing it. But GHO still runs a roughly $18M deficit, and its growth depends on Aave's own loan demand, which is crypto-native and cyclical. Aave starts from lending and builds a dollar on top of that. Sky starts at the opposite end, from the dollar and builds lending on top of it with Spark. Essentially, Sky's bet is the easier one, which could leave it better positioned even though Aave is better known.
+Aave understands this, and is using GHO to move from renting the dollar to issuing it. But GHO still runs a roughly $18M deficit, and its growth depends on Aave's own loan demand, which is tied to native digital assets and cyclical. Aave starts from lending and builds a dollar on top of that. Sky starts at the opposite end, from the dollar and builds lending on top of it with Spark. Essentially, Sky's bet is the easier one, which could leave it better positioned even though Aave is better known.
 
 While lending venues compete, the larger position is on who owns the dollar and who owns the user. Those two fights get settled on lending venues as the battlegrounds.
 
