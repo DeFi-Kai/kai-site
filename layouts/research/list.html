@@ -19,35 +19,10 @@
 </div>
 {{- end }}
 
-{{/* Ordered group definitions. Posts opt in via `research_group` in front matter. */}}
-{{- $groups := slice
-  (dict "key" "market-structure" "title" "Market Structure & Risk")
-  (dict "key" "trade-ideas" "title" "Investment Research / Trade Ideas")
-  (dict "key" "applied-research" "title" "Applied Research")
-}}
-
-{{/* Include applied research published as case studies without duplicating the articles. */}}
-{{- $all := union .RegularPages (where site.RegularPages "Params.research_group" "applied-research") }}
-{{- $grouped := slice }}
-
-{{- range $groups }}
-{{- $pages := where $all "Params.research_group" .key }}
-{{- if $pages }}
-{{- $grouped = $grouped | append $pages }}
-<h2 class="research-group-heading">{{ .title }}</h2>
-{{- range $pages }}
+{{/* Include research published in other sections without duplicating its page. */}}
+{{- $pages := union .RegularPages (where site.RegularPages "Params.research_listing" true) }}
+{{- range $pages.ByDate.Reverse }}
 {{- partial "research-entry.html" . }}
-{{- end }}
-{{- end }}
-{{- end }}
-
-{{/* Anything missing (or carrying an unknown) research_group still shows up. */}}
-{{- $ungrouped := complement $grouped $all }}
-{{- if $ungrouped }}
-<h2 class="research-group-heading">Other</h2>
-{{- range $ungrouped }}
-{{- partial "research-entry.html" . }}
-{{- end }}
 {{- end }}
 
 {{- end }}{{- /* end main */ -}}
