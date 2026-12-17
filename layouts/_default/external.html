@@ -7,7 +7,7 @@
   </header>
   <div class="post-content">
     {{- if $externalUrl }}
-    <p><a href="{{ $externalUrl }}" target="_blank" rel="noopener noreferrer">{{ .Title }}</a></p>
+    <p><a href="{{ $externalUrl }}"{{ if not (hasPrefix $externalUrl site.BaseURL) }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Title }}</a></p>
     {{- else }}
     <p>This post links to an external source.</p>
     {{- end }}

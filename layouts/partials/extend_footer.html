@@ -9,11 +9,21 @@
     if (anchor.closest('.home-info .featured-work')) return;
     const href = anchor.getAttribute('href');
     if (!href) return;
-    if (href.startsWith('#')) return;
+    if (href === '#') return;
     if (href.startsWith('javascript:')) return;
     if (href.startsWith('mailto:')) return;
     if (href.startsWith('tel:')) return;
-    if (anchor.href === new URL('{{ "about/" | relURL }}', window.location.href).href) return;
+    const url = new URL(href, window.location.href);
+    if (url.origin === window.location.origin && url.pathname === window.location.pathname &&
+        url.search === window.location.search && url.hash) {
+      anchor.setAttribute('href', url.hash);
+      anchor.removeAttribute('target');
+      return;
+    }
+    if (url.origin === window.location.origin && url.pathname.startsWith('{{ "" | relURL }}')) {
+      anchor.removeAttribute('target');
+      return;
+    }
     anchor.setAttribute('target', '_blank');
     anchor.setAttribute('rel', 'noopener');
   });

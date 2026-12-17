@@ -21,7 +21,7 @@
   {{- end }}
   {{- $externalUrl := .Param "externalUrl" }}
   {{- if $externalUrl }}
-  <a class="entry-link" aria-label="post link to {{ .Title | plainify }}" href="{{ $externalUrl }}" target="_blank" rel="noopener noreferrer"></a>
+  <a class="entry-link" aria-label="post link to {{ .Title | plainify }}" href="{{ $externalUrl }}"{{ if not (hasPrefix $externalUrl site.BaseURL) }} target="_blank" rel="noopener noreferrer"{{ end }}></a>
   {{- else }}
   <a class="entry-link" aria-label="post link to {{ .Title | plainify }}" href="{{ .Permalink }}"></a>
   {{- end }}
